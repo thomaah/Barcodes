@@ -1,0 +1,726 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 110;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		EA0000000000000000000012 /* EANKit in Frameworks */ = {isa = PBXBuildFile; productRef = EA0000000000000000000010 /* EANKit */; };
+		EA0000000000000000000013 /* EANKit in Frameworks */ = {isa = PBXBuildFile; productRef = EA0000000000000000000011 /* EANKit */; };
+		EA0000000000000000000014 /* ShowBarcode.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = EA0000000000000000000005 /* ShowBarcode.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		E24000B230E019A50033A656 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E240009C30E019A40033A656 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E24000A330E019A40033A656;
+			remoteInfo = Barcodes;
+		};
+		E24000BC30E019A50033A656 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E240009C30E019A40033A656 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E24000A330E019A40033A656;
+			remoteInfo = Barcodes;
+		};
+		EA000000000000000000000B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E240009C30E019A40033A656 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = EA0000000000000000000001;
+			remoteInfo = ShowBarcode;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		EA000000000000000000000A /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			dstPath = "";
+			dstSubfolder = PlugIns;
+			files = (
+				EA0000000000000000000014 /* ShowBarcode.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		E24000A430E019A40033A656 /* Barcodes.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Barcodes.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E24000B130E019A50033A656 /* BarcodesTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BarcodesTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		E24000BB30E019A50033A656 /* BarcodesUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BarcodesUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		EA0000000000000000000005 /* ShowBarcode.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = ShowBarcode.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		E24000A630E019A40033A656 /* Barcodes */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Barcodes;
+			sourceTree = "<group>";
+		};
+		E24000B430E019A50033A656 /* BarcodesTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = BarcodesTests;
+			sourceTree = "<group>";
+		};
+		E24000BE30E019A50033A656 /* BarcodesUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = BarcodesUITests;
+			sourceTree = "<group>";
+		};
+		EA0000000000000000000002 /* Shared */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		EA0000000000000000000003 /* ShowBarcode */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = ShowBarcode;
+			sourceTree = "<group>";
+		};
+		EA0000000000000000000004 /* Config */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Config;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		E24000A130E019A40033A656 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+				EA0000000000000000000012 /* EANKit in Frameworks */,
+			);
+		};
+		E24000AE30E019A50033A656 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+			);
+		};
+		E24000B830E019A50033A656 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+			);
+		};
+		EA0000000000000000000008 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			files = (
+				EA0000000000000000000013 /* EANKit in Frameworks */,
+			);
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		E240009B30E019A40033A656 = {
+			isa = PBXGroup;
+			children = (
+				E24000A630E019A40033A656 /* Barcodes */,
+				EA0000000000000000000002 /* Shared */,
+				EA0000000000000000000003 /* ShowBarcode */,
+				EA0000000000000000000004 /* Config */,
+				E24000B430E019A50033A656 /* BarcodesTests */,
+				E24000BE30E019A50033A656 /* BarcodesUITests */,
+				E24000A530E019A40033A656 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		E24000A530E019A40033A656 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E24000A430E019A40033A656 /* Barcodes.app */,
+				EA0000000000000000000005 /* ShowBarcode.appex */,
+				E24000B130E019A50033A656 /* BarcodesTests.xctest */,
+				E24000BB30E019A50033A656 /* BarcodesUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		E24000A330E019A40033A656 /* Barcodes */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E24000C330E019A50033A656 /* Build configuration list for PBXNativeTarget "Barcodes" */;
+			buildPhases = (
+				E24000A030E019A40033A656 /* Sources */,
+				E24000A130E019A40033A656 /* Frameworks */,
+				E24000A230E019A40033A656 /* Resources */,
+				EA000000000000000000000A /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				EA000000000000000000000C /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				E24000A630E019A40033A656 /* Barcodes */,
+				EA0000000000000000000002 /* Shared */,
+			);
+			name = Barcodes;
+			packageProductDependencies = (
+				EA0000000000000000000010 /* EANKit */,
+			);
+			productName = Barcodes;
+			productReference = E24000A430E019A40033A656 /* Barcodes.app */;
+			productType = "com.apple.product-type.application";
+		};
+		E24000B030E019A50033A656 /* BarcodesTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E24000C630E019A50033A656 /* Build configuration list for PBXNativeTarget "BarcodesTests" */;
+			buildPhases = (
+				E24000AD30E019A50033A656 /* Sources */,
+				E24000AE30E019A50033A656 /* Frameworks */,
+				E24000AF30E019A50033A656 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E24000B330E019A50033A656 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				E24000B430E019A50033A656 /* BarcodesTests */,
+			);
+			name = BarcodesTests;
+			productName = BarcodesTests;
+			productReference = E24000B130E019A50033A656 /* BarcodesTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		E24000BA30E019A50033A656 /* BarcodesUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E24000C930E019A50033A656 /* Build configuration list for PBXNativeTarget "BarcodesUITests" */;
+			buildPhases = (
+				E24000B730E019A50033A656 /* Sources */,
+				E24000B830E019A50033A656 /* Frameworks */,
+				E24000B930E019A50033A656 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E24000BD30E019A50033A656 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				E24000BE30E019A50033A656 /* BarcodesUITests */,
+			);
+			name = BarcodesUITests;
+			productName = BarcodesUITests;
+			productReference = E24000BB30E019A50033A656 /* BarcodesUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		EA0000000000000000000001 /* ShowBarcode */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EA000000000000000000000D /* Build configuration list for PBXNativeTarget "ShowBarcode" */;
+			buildPhases = (
+				EA0000000000000000000007 /* Sources */,
+				EA0000000000000000000008 /* Frameworks */,
+				EA0000000000000000000009 /* Resources */,
+			);
+			buildRules = (
+			);
+			fileSystemSynchronizedGroups = (
+				EA0000000000000000000002 /* Shared */,
+				EA0000000000000000000003 /* ShowBarcode */,
+			);
+			name = ShowBarcode;
+			packageProductDependencies = (
+				EA0000000000000000000011 /* EANKit */,
+			);
+			productName = ShowBarcode;
+			productReference = EA0000000000000000000005 /* ShowBarcode.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E240009C30E019A40033A656 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2700;
+				LastUpgradeCheck = 2700;
+				TargetAttributes = {
+					E24000A330E019A40033A656 = {
+						CreatedOnToolsVersion = 27.0;
+					};
+					E24000B030E019A50033A656 = {
+						CreatedOnToolsVersion = 27.0;
+						TestTargetID = E24000A330E019A40033A656;
+					};
+					E24000BA30E019A50033A656 = {
+						CreatedOnToolsVersion = 27.0;
+						TestTargetID = E24000A330E019A40033A656;
+					};
+				};
+			};
+			buildConfigurationList = E240009F30E019A40033A656 /* Build configuration list for PBXProject "Barcodes" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = E240009B30E019A40033A656;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				EA0000000000000000000006 /* XCLocalSwiftPackageReference "../EANKit" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = E24000A530E019A40033A656 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E24000A330E019A40033A656 /* Barcodes */,
+				EA0000000000000000000001 /* ShowBarcode */,
+				E24000B030E019A50033A656 /* BarcodesTests */,
+				E24000BA30E019A50033A656 /* BarcodesUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		E24000A230E019A40033A656 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+		E24000AF30E019A50033A656 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+		E24000B930E019A50033A656 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+		EA0000000000000000000009 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			files = (
+			);
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		E24000A030E019A40033A656 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+		E24000AD30E019A50033A656 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+		E24000B730E019A50033A656 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+		EA0000000000000000000007 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			files = (
+			);
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		E24000B330E019A50033A656 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E24000A330E019A40033A656 /* Barcodes */;
+			targetProxy = E24000B230E019A50033A656 /* PBXContainerItemProxy */;
+		};
+		E24000BD30E019A50033A656 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E24000A330E019A40033A656 /* Barcodes */;
+			targetProxy = E24000BC30E019A50033A656 /* PBXContainerItemProxy */;
+		};
+		EA000000000000000000000C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = EA0000000000000000000001 /* ShowBarcode */;
+			targetProxy = EA000000000000000000000B /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		E24000C130E019A50033A656 /* Debug configuration for PBXProject "Barcodes" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				APP_BUNDLE_ID = com.example.Barcodes;
+				APP_GROUP_ID = "group.$(APP_BUNDLE_ID)";
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = NO;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		E24000C230E019A50033A656 /* Release configuration for PBXProject "Barcodes" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				APP_BUNDLE_ID = com.example.Barcodes;
+				APP_GROUP_ID = "group.$(APP_BUNDLE_ID)";
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = NO;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		E24000C430E019A50033A656 /* Debug configuration for PBXNativeTarget "Barcodes" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Config/Shared.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = T8Q4J6BT54;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Config/Barcodes-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = Barcodes;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "Saves the barcode image you chose to share to your photos.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID)";
+				"PRODUCT_BUNDLE_IDENTIFIER[sdk=iphoneos*]" = com.thomaah.Barcodes;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		E24000C530E019A50033A656 /* Release configuration for PBXNativeTarget "Barcodes" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Config/Shared.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = T8Q4J6BT54;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Config/Barcodes-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = Barcodes;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "Saves the barcode image you chose to share to your photos.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID)";
+				"PRODUCT_BUNDLE_IDENTIFIER[sdk=iphoneos*]" = com.thomaah.Barcodes;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
+		E24000C730E019A50033A656 /* Debug configuration for PBXNativeTarget "BarcodesTests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = T8Q4J6BT54;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID)Tests";
+				"PRODUCT_BUNDLE_IDENTIFIER[sdk=iphoneos*]" = com.thomaah.BarcodesTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Barcodes.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Barcodes";
+			};
+			name = Debug;
+		};
+		E24000C830E019A50033A656 /* Release configuration for PBXNativeTarget "BarcodesTests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = T8Q4J6BT54;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID)Tests";
+				"PRODUCT_BUNDLE_IDENTIFIER[sdk=iphoneos*]" = com.thomaah.BarcodesTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Barcodes.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Barcodes";
+			};
+			name = Release;
+		};
+		E24000CA30E019A50033A656 /* Debug configuration for PBXNativeTarget "BarcodesUITests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID)UITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_DEFAULT_ACTOR_ISOLATION = nonisolated;
+				TEST_TARGET_NAME = Barcodes;
+			};
+			name = Debug;
+		};
+		E24000CB30E019A50033A656 /* Release configuration for PBXNativeTarget "BarcodesUITests" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID)UITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_DEFAULT_ACTOR_ISOLATION = nonisolated;
+				TEST_TARGET_NAME = Barcodes;
+			};
+			name = Release;
+		};
+		EA000000000000000000000E /* Debug configuration for PBXNativeTarget "ShowBarcode" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Config/Shared.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = T8Q4J6BT54;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Config/ShowBarcode-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Show Barcode";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "Saves the barcode image you chose to share to your photos.";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID).ShowBarcode";
+				"PRODUCT_BUNDLE_IDENTIFIER[sdk=iphoneos*]" = com.thomaah.Barcodes.ShowBarcode;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		EA000000000000000000000F /* Release configuration for PBXNativeTarget "ShowBarcode" */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Config/Shared.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = T8Q4J6BT54;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Config/ShowBarcode-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Show Barcode";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "Saves the barcode image you chose to share to your photos.";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID).ShowBarcode";
+				"PRODUCT_BUNDLE_IDENTIFIER[sdk=iphoneos*]" = com.thomaah.Barcodes.ShowBarcode;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		E240009F30E019A40033A656 /* Build configuration list for PBXProject "Barcodes" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E24000C130E019A50033A656 /* Debug configuration for PBXProject "Barcodes" */,
+				E24000C230E019A50033A656 /* Release configuration for PBXProject "Barcodes" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		E24000C330E019A50033A656 /* Build configuration list for PBXNativeTarget "Barcodes" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E24000C430E019A50033A656 /* Debug configuration for PBXNativeTarget "Barcodes" */,
+				E24000C530E019A50033A656 /* Release configuration for PBXNativeTarget "Barcodes" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		E24000C630E019A50033A656 /* Build configuration list for PBXNativeTarget "BarcodesTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E24000C730E019A50033A656 /* Debug configuration for PBXNativeTarget "BarcodesTests" */,
+				E24000C830E019A50033A656 /* Release configuration for PBXNativeTarget "BarcodesTests" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		E24000C930E019A50033A656 /* Build configuration list for PBXNativeTarget "BarcodesUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E24000CA30E019A50033A656 /* Debug configuration for PBXNativeTarget "BarcodesUITests" */,
+				E24000CB30E019A50033A656 /* Release configuration for PBXNativeTarget "BarcodesUITests" */,
+			);
+			defaultConfigurationName = Release;
+		};
+		EA000000000000000000000D /* Build configuration list for PBXNativeTarget "ShowBarcode" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EA000000000000000000000E /* Debug configuration for PBXNativeTarget "ShowBarcode" */,
+				EA000000000000000000000F /* Release configuration for PBXNativeTarget "ShowBarcode" */,
+			);
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		EA0000000000000000000006 /* XCLocalSwiftPackageReference "../EANKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ../EANKit;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		EA0000000000000000000010 /* EANKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = EA0000000000000000000006 /* XCLocalSwiftPackageReference "../EANKit" */;
+			productName = EANKit;
+		};
+		EA0000000000000000000011 /* EANKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = EA0000000000000000000006 /* XCLocalSwiftPackageReference "../EANKit" */;
+			productName = EANKit;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = E240009C30E019A40033A656 /* Project object */;
+	validationLevel = 1;
+}
